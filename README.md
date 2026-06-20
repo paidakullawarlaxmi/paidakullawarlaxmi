@@ -1,4 +1,4 @@
-# 💫 About Me:
+## About Me:
 ## Hi there 👋, I'm Laxmi<br><br>🎓 Final Year Engineering Student<br><br>I am a passionate and dedicated learner interested in Software Development, Artificial Intelligence, and Machine Learning. I enjoy building projects, solving coding challenges, and continuously improving my technical skills.<br><br>### 🛠️ Skills<br>- HTML, CSS<br>- JavaScript<br>- Python<br>- Data Structures & Algorithms<br>- Machine Learning (Basic)<br>- Artificial Intelligence (Basic)<br><br>### 🌱 Currently Learning<br>- Java AND PYTHON <br>- Problem Solving & DSA<br>- AI/ML Projects<br><br>## 🤝 Looking for Collaboration<br>- Web Development Projects<br>- Open Source Contributions<br>- AI/ML Beginner Projects<br>- Python-Based Applications<br><br>### 🎯 Career Goal<br>To secure a Software Development Engineer (SDE) role and contribute to innovative technology solutions.<br><br>### ⚡ Fun Fact<br>I believe consistency beats talent when talent doesn't work consistently.<br><br>📫 Let's connect and build something amazing together!
 
 
